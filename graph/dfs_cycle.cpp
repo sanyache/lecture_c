@@ -4,7 +4,7 @@
 using namespace std;
 
 
-bool dfs(vector<vector <int>> adj, int start, vector<int> &visited){
+bool dfs(const vector<vector<int>> &adj, int start, vector<int> &visited){
     visited[start] = 1;
 
     for(auto vertex: adj[start]){
